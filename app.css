@@ -1,0 +1,20 @@
+
+#form {
+    input {
+        border-bottom: 1px solid white;
+    }
+}
+
+#containerMsgError {
+    width: 400px;
+    height: 300px;
+    display: flex;
+    position: relative;
+    & > div {
+        width: 400px;
+        & > p:nth-child(10) {
+            width: 100%;
+            color: rgb(84, 84, 84);
+        }
+    }
+}

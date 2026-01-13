@@ -1,0 +1,39 @@
+* {
+    margin: 0; padding: 0; box-sizing: border-box;/* 
+    color: var(--colorPrimary); */
+    font-size: 18px;
+}
+
+:root {
+    --colorPrimary: #ffffff;
+    --colorBackgound: #555555;
+}
+
+
+
+html {
+    background-image: url('https://wallpaper.dog/large/20621590.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: right;
+    width: 100vw;
+    height: 100vh;
+    position: relative;/* 
+    overflow: hidden; */
+}
+
+html::before {
+    background-color: rgba(255, 255, 255, 0.76);
+    content: "";
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    z-index: -100;
+    position: fixed;
+}
+
+input, select {
+    background: none;
+    border: none;
+}

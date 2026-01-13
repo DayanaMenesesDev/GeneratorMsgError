@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./normalize.css">
+    <link rel="stylesheet" href="./app.css">
+</head>
+<body>
+    <header></header>
+    <body>
+        <form id="form">
+            <div class="container-table">
+                <label for="tables">Mesa:</label>
+                <select id="tables"required>
+                <option value="0" disabled selected>-- Selecciona la mesa --</option>
+                <option value="ATGXBAC101">BACCARAT</option>
+                <option value="ATGXAB101">ANDAR BAHAR</option>
+                <option value="ATGX1DT101">DT 1 DAY</option>
+                <option value="ATGXPOK101">20-20 POKER</option>
+                <option value="ATGX1TP101">TP 1 DAY</option>
+                <option value="ATGXAK47101">AK47 TEENPATTI</option>
+                <option value="ATGX29BC101">29 BACCARAT</option>
+                <option value="ATGXCAW101">CASINO WAR</option>
+                <option value="ATGXRT17101">RACE TO 17</option>
+                <option value="ATGXDT2101">DRAGON TIGER 2</option>
+                <option value="ATGXRT101">ROULETTE</option>
+                <option value="ATGXB101">SICBO</option>
+                </select>
+            </div>
+            <div>
+                <input required type="text" placeholder="RoundID" id="roundID">
+            </div>
+            <div>
+                <label for="resultGame">Result?</label>
+                <input type="checkbox" id="resultGame">
+            </div>
+                <label for="errorBy">Error of dealer?</label>
+                <input type="checkbox" id="errorBy">
+            <div>
+                <input type="time" id="time" required>
+            </div>
+            <div>
+                <input type="text" list="listError" id="inputError" placeholder="Select your error" required>
+                <datalist id="listError">
+                    
+
+                    <option value="DE01 - Dealer escanea en desorden"></option>
+                    <option value="DE02 - Dealer hace doble escaneo"></option>
+                    <option value="DE03 - Carta expuesta dentro del sabot"></option>
+                    <option value="DE04 - Dealer escanea carta extra"></option>
+                    <option value="DE05 - Dealer expone carta durante el corte"></option>
+                    <option value="DE06 - Dealer escanea carta en tiempo de apuesta"></option>
+                    <option value="DE07 - Carta extranjera"></option>
+                    <option value="DE08 - Carta al piso"></option>
+                    <option value="DE09 - Dealer escanea segunda carta de quema"></option>
+                    <option value="DE010 - Dealer escanea carta de quema"></option>
+                    <option value="DE011 - Se refresca navegador y se pierde ronda"></option>
+                    <option value="DE012 - Dealer omite carta"></option>
+                    <option value="DE013 - Se refresca navegador y se pierde ronda"></option>
+                    <option value="DE014 - Dealer recoge cartas pero no pierden el orden"></option>
+                    
+                    
+                    <option value="RT01 - Bola fuera del cilindro"></option>
+                    <option value="RT02 - Resbala bola"></option>
+                    <option value="RT03 - Dealer detiene el cilindro"></option>
+                    <option value="RT04 - Dealer lanza bola para el mismo sentido que el cilindro"></option>
+
+
+                    <option value="SB01 - Dado montado"></option>
+                    <option value="SB02 - Dealer envia resultado incorrecto"></option>
+                    <option value="SB03 - Dealer agita en tiempo de apuesta"></option>
+                    <option value="SB04 - Dealer agita 2 veces en la misma ronda"></option>
+                    <option value="SB05 - Dado ladeado"></option>
+                    
+
+                    <option value="Sys01 - Se refresca y se pierde ronda"></option>
+                    <option value="Sys02 - falla maquina, se cambia de mazo"></option>
+                    <option value="Sys03 - falla maquina, se cambia de mazo y maquina"></option>
+
+
+                </datalist>
+            </div>
+            <div>
+                <input placeholder="link video" type="text" id="linkVideo" required>
+            </div>
+
+            <input id="submit" type="submit">
+        </form>
+
+
+        <section id="containerMsgError">
+        </section>
+
+
+    </body>
+<!--     <script>
+        const form = document.getElementById('form')
+
+
+    </script> -->
+    <script type="module" src="./app.js"></script>
+</body>
+</html>
